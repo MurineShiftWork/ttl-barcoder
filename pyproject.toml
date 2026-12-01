@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "ttl-barcoder"
 dynamic = ["version"]
 authors = [
-    { name = "Lars B. Rollik", email = "lars@rollik.me" }
+    { name = "Lars B. Rollik", email = "code@rollik.me" }
 ]
 description = "Modular barcode generation for TTL synchronization with clean hardware separation"
 readme = "README.md"
